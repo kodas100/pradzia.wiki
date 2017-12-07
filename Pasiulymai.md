@@ -1,4 +1,4 @@
-#1 Sukurti pilnai veikiančią IT sistemą ligoninei
+# 1 Sukurti pilnai veikiančią IT sistemą ligoninei
 Problema
 Ligoninėse įdiegta daug skirtingų IT sistemų. Dalis jų nebepalaikomos, todėl bet kokios integracijos su centrinėmis duomenų stotimis ar kitomis bendromis IT sistemomis tampa neįmanoma užduotimi. Be to, už mokesčių mokėtojų pinigus sukuria daug skirtingų sistemų, kurioms prižiūrėti reikia atskirų biudžetų. Švaistomi pinigai.
 Sprendimas
@@ -7,7 +7,7 @@ Komanda
 Donatas Prialgauskas
 Mantas Zimnickas, Python, Ansible, PostgreSQL
 Aleksandr Golubovskij, Node.js, php, js, vagrant, ansible, sql, nosql
-#2 Padaryti visų e-sveikatos servisų monitoringą
+# 2 Padaryti visų e-sveikatos servisų monitoringą
 Problema
 Nėra viešai prieinamo realaus laiko visų servisų monitoringo. Atskiros sistemos dalys daro monitoringą, tačiau stebį tik savo paslaugas.
 Sprendimas
@@ -18,7 +18,7 @@ ELK
 Komanda
 Mantas Zimnickas, Python, Ansible
 Aleksandr Golubovskij
-#3 Perrašyti ESPBI IS nuo nulio
+# 3 Perrašyti ESPBI IS nuo nulio
 Problema
 ESPBI IS pastatyta ant Oracle duomenų bazės, Oracle licencijos kainuoja didelius pinigus, kiekvienais metais. Tai reiškia, kad tokiai sistemai palaikyti nuolat reikės pinigų dėl vendor lock-in. Be to, sistema yra uždaro kodo, turinti fiksuotą garantinį laikotarpį, todėl neaišku, kas bus, kai baigsis garantija. Be to, esamas įgyvendinimas nėra labai optimalus. Abejonių kelianti asmens duomenų apsaugos realizacija.
 Sprendimas
@@ -33,7 +33,7 @@ Komanda
 Mantas Zimnickas, Python, Ansible
 Aidis Stukas, Python programuotojas
 
-#4 Web UI skirtas šeimos gydytojo darbo vietai
+# 4 Web UI skirtas šeimos gydytojo darbo vietai
 Problema
 Yra daug įvairių HISų (Health IS) naudojamų gydymo įstaigose. Kai kurios iš jų veikia gerai ir turi gerą integraciją su ESPBI IS, tačiau jos dažniausiai naudojamos didelėse gydymo įstaigose, brangiai kainuoja ir yra per didelės mažoms šeimos klinikoms. Kitos HIS sistemos yra prastai palaikomos, su pasibaigusia priežiūros garantija, neturinčios arba turinčios prastą integraciją su ESPBI IS.
 Sprendimas
@@ -49,7 +49,7 @@ Tyrimų laborantai
 ?
 Komanda
 Mantas Zimnickas, Python, Ansible, PostgreSQL
-#5 Web UI skirtas registracijai pas gydytoją
+# 5 Web UI skirtas registracijai pas gydytoją
 Problema
 Nėra patogios priemonės registravimuisi pas gydytoją bet kurioje gydymo įstaigoje.
 Sprendimas
@@ -58,7 +58,7 @@ Patogus Web UI skirtas registracija pas gydytoją ar norint užsirašyti tyrimam
 Užsirašius pas gydytoją, būtų siunčiamas priminimas, apie užsirašymą. Galėtų būti pateikta informacija kaip patekti pas gydytoją, kuriame aukšte, korpuse yra kabinetas ir pan.
 Komanda
 Mantas Zimnickas, Python, Ansible, PostgreSQL
-#6 Paciento ligos istorijos Web UI
+# 6 Paciento ligos istorijos Web UI
 Problema
 Nėra patogios priemonės pacientui susipažinti su savo ligos istorija ir su gydymo ar tyrimų rezultatais, gydytojo išvadomis ir pan.
 Sprendimas
@@ -66,7 +66,7 @@ Web UI, kuris leistų peržiūrėti paciento ligos istoriją, gydymo ar tyrimų 
 Komanda
 
 
-#7 Pagalbinė automatizuota priemonė diagnozei nustatyti
+# 7 Pagalbinė automatizuota priemonė diagnozei nustatyti
 https://github.com/Kodas100/Pagalbine-automatizuota-priemone-diagnozei-nustatyti
 Problema
 Tais atvejais, kai susirgimas nėra rimtas ir reikia paprasčiausios konsultacijos, registravimasis vizitui ir vykimas pas gydytoją gali atimti daug laiko. Todėl dažnai pacientai gali nuspręsti nesikreipti pas gydytoją iš vis.
