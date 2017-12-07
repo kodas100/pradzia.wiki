@@ -1,4 +1,3 @@
-
 # Situacijos analizė
 
 ## Registrų Centro paaiškinimai
